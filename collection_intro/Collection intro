@@ -1,0 +1,54 @@
+Collection Framework:
+
+
+collection framework is a unified architecture for storing, manipulating and processing
+the group of objects.
+
+A set of interfaces, classes and algorithms are used to store, manipulate and process the group of objects.
+
+
+1. Iterable(Root Interface) -> Collection( extends Iterbale)
+
+2. Collection -> List, set, Queue( extends collection Interface)
+
+3. List -> ArrayList, LinkedList(Implements List Interface)
+
+4. Set -> Hashset, LinkedHashset(implements set Interface)
+
+5. Set -> SortedSet( extends set Interface)<-- Treeset( implements sortedset Interface)
+
+6. Map - Hashtable, LinkedHashMap, HashMap( implements Map Interface)
+
+7. Map -> SortedMap( extends Map Interface) <-- TreeMap( implements SortedMap Interface)
+
+8. Map >-> ConcurrentHashMap
+
+---------------------------------------------------------------------------
+
+Iterable( Root Interface for collection)
+
+Iterable is the root interface of collections framework.
+Any classes that implements Iterbale can be iterated( iterator()) by using enhanced for-loop(for-each loop)
+
+means, iterable interface has iterator() method which provides hasNext(), next() and remove() methods.
+
+List<String> list = List.of("c","java");
+for(string a: list){
+	s.o.p(a)
+	}
+
+which is equals to
+
+Iterator<string> it = list.iterator();
+while(it.hasNext()){
+String s = it.next();
+s.o.p(s);
+}
+
+-------------------------------------------------------------------------
+Collection( Root Interface for list, set, queue):
+
+Represents group of elements/objects.
+Common methods: add(), remove(), size(),isEmpty()
+
+-----------------------------------------------
